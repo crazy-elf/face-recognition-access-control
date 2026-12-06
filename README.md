@@ -8,7 +8,7 @@ A working physical prototype of a door that recognizes a registered user by face
 
 **Author:** Maria Seturidze ([GitHub](https://github.com/crazy-elf) · [LinkedIn](https://www.linkedin.com/in/mariaseturidze))
 
-Live demonstration of the prototype
+**Live demo, the system recognizes the user, the LED turns green and the door opens:**
 
 https://github.com/user-attachments/assets/96a4615d-896e-4402-870c-a879a2eefcf8
 
